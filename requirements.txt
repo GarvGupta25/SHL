@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+pydantic
+python-dotenv
+requests
+faiss-cpu
+sentence-transformers
+numpy
+torch
