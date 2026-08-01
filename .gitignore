@@ -2,3 +2,14 @@
 __pycache__/
 *.pyc
 .huggingface/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.log
+tempCodeRunnerFile.*
+catalog_vectors.npy
+*.tmp
